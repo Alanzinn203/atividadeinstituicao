@@ -1,0 +1,14 @@
+﻿CREATE DATABASE IES_DB;
+GO
+
+
+USE IES_DB;
+GO
+
+
+CREATE TABLE DISCIPLINAS (
+    disciplinaid INT IDENTITY(1,1) PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    cargahoraria INT NOT NULL
+);
+GO

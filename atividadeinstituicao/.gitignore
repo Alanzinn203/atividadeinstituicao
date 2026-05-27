@@ -1,0 +1,13 @@
+# Pastas de compilação
+bin/
+obj/
+
+# Pastas e ficheiros do Visual Studio
+.vs/
+*.user
+*.suo
+
+# Base de dados (se estiverem na pasta do projeto)
+*.mdf
+*.ldf
+*.db

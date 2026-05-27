@@ -1,0 +1,332 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\persistencia\\disciplinaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\persistencia\\disciplinaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\persistencia\\disciplinaservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\persistencia\\disciplinaservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\persistencia\\efcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\persistencia\\efcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\persistencia\\disciplinadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\persistencia\\disciplinadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\turma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\turma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\matricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\matricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\instituicao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\instituicao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\endereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\endereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\disciplina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\disciplina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\departamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\departamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\modelo\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\modelo\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\segundoprojeto.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\segundoprojeto.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\segundoprojeto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\segundoprojeto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|c:\\users\\paulo henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{2B4BC74B-77F3-46A3-B68D-135CB3769581}|atividadeinstituicao\\SegundoProjeto.csproj|solutionrelative:atividadeinstituicao\\sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DisciplinaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Persistencia\\DisciplinaDAL.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Persistencia\\DisciplinaDAL.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Persistencia\\DisciplinaDAL.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Persistencia\\DisciplinaDAL.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwA8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:32:03.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DisciplinaServico.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Persistencia\\DisciplinaServico.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Persistencia\\DisciplinaServico.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Persistencia\\DisciplinaServico.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Persistencia\\DisciplinaServico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:32:40.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EFContext.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Persistencia\\EFContext.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Persistencia\\EFContext.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Persistencia\\EFContext.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Persistencia\\EFContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwBUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T21:35:06.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Program.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Program.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Program.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T23:29:41.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DisciplinaForm.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Persistencia\\DisciplinaForm.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Persistencia\\DisciplinaForm.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Persistencia\\DisciplinaForm.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Persistencia\\DisciplinaForm.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowB8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:32:26.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Turma.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Turma.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Turma.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Turma.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Turma.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:31:52.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Curso.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Curso.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Curso.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Curso.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Curso.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAA0wCQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:30:17.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Matricula.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Matricula.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Matricula.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Matricula.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Matricula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:31:27.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Instituicao.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Instituicao.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Instituicao.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Instituicao.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Instituicao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:31:08.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Enums.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Enums.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Enums.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:30:56.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Endereco.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Endereco.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Endereco.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Endereco.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Endereco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:30:41.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Disciplina.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Disciplina.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Disciplina.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Disciplina.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Disciplina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:30:29.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Departamento.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Departamento.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Departamento.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Departamento.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Departamento.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAywA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:30:26.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Professor.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Professor.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Professor.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Professor.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Professor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:31:44.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Aluno.cs",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\Modelo\\Aluno.cs",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\Modelo\\Aluno.cs",
+              "RelativeToolTip": "atividadeinstituicao\\Modelo\\Aluno.cs",
+              "ViewState": "AgIAAAEAAADgxE7sxI4YwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T22:29:54.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SegundoProjeto",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\SegundoProjeto.csproj",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\SegundoProjeto.csproj",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\SegundoProjeto.csproj",
+              "RelativeToolTip": "atividadeinstituicao\\SegundoProjeto.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-27T21:51:50.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SegundoProjeto.csproj",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\SegundoProjeto.csproj",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\SegundoProjeto.csproj",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\SegundoProjeto.csproj",
+              "RelativeToolTip": "atividadeinstituicao\\SegundoProjeto.csproj",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-27T22:53:08.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "atividadeinstituicao\\SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\Paulo Henrique\\source\\repos\\atividadeinstituicao\\atividadeinstituicao\\SQLQuery1.sql",
+              "RelativeToolTip": "atividadeinstituicao\\SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T23:34:33.337Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
